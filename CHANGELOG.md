@@ -13,3 +13,7 @@ SC-NC-BRIDGES — repository foundation
 ## [Unreleased]
 
 Repository foundation and validation tooling are being prepared. There is no released package, NIR bridge, framework adapter, model importer, registered record format or hosted service.
+
+### Changed
+
+- The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, griffelib to 2.4.1, markdown to 3.11.3, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, mypy to 2.4.1, virtualenv to 21.14.13 and zizmor to 1.32.0 and adds ast-serialize 0.13.1; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
