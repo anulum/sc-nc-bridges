@@ -18,3 +18,7 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 - The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Bridges", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves coverage to 7.17.3, griffelib to 2.4.1, markdown to 3.11.3, mkdocstrings to 1.0.8, mkdocstrings-python to 2.0.11, mypy to 2.4.1, virtualenv to 21.14.13 and zizmor to 1.32.0 and adds ast-serialize 0.13.1; the rejection lock moves coverage to 7.17.3; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
+
+### Security
+
+- The development lock moves filelock from 4.2.1 to 4.3.0, which fixes the 30 security advisories pip-audit reports for 4.2.1 (filelock is a development tool dependency). The dependency receipt records what moved, and every pinned digest follows the changed files.
