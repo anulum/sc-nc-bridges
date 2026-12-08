@@ -8,11 +8,26 @@ Contact: www.anulum.li | protoscience@anulum.li
 SC-NC-BRIDGES — repository foundation
 -->
 
+<p align="center">
+  <img src="docs/assets/sc-nc-bridges_header.png" width="1280" alt="SC NeuroCore Bridges: Directional interchange and external-provider adapters with declared transformation assumptions and losses; model equations and lowering retain their owners">
+</p>
+
 # SC-NC Bridges
+
+[![Repository correctness](https://github.com/anulum/sc-nc-bridges/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anulum/sc-nc-bridges/actions/workflows/ci.yml)
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/anulum)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-anulum-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/anulum)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
+[![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-bridges)](https://api.reuse.software/info/github.com/anulum/sc-nc-bridges)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17628/badge)](https://www.bestpractices.dev/projects/17628)
 
 SC-NC Bridges is being built as the bridge layer split out of SC-NeuroCore: the NIR exchange bundles that carry spiking networks to and from other frameworks, the adapters that measure what an exchange loses, and the import of domain models. It imports SC-NC Core, SC-NC Catalogue, SC-NC Engine, SC-NC Data, SC-NC Compiler and SC-NC Hardware. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed NIR bridge, framework adapter, model importer or qualified record schema.
 
-SC-NC Bridges is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md) shows the whole programme and where this repository sits in it.
+SC-NC Bridges is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](docs/ecosystem.md), shared by every repository of the group, shows the whole programme and where this repository sits in it.
+
+<p align="center">
+  <a href="docs/ecosystem.md"><img src="docs/assets/sc_neurocore_group_map.svg" width="960" alt="Group map of the SC Neuromorphic Computing Systems programme: every repository and where it sits"></a>
+</p>
 
 **What does not exist yet:**
 - any code moved from SC-NeuroCore;
@@ -65,16 +80,36 @@ Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting
 
 **Not claimed:**
 - a hosted service, released package or DOI;
-- a public CI status;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
 
 Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is available through the contact in [NOTICE](NOTICE.md).
 
-![ANULUM](docs/assets/anulum_logo_company.jpg)
+<!-- standards:start -->
+<!-- tier0v2:hand-written pending-regeneration -->
+## Standards
 
-![Fortis Studio](docs/assets/fortis_studio_logo.jpg)
+**Implements:** REUSE · SPDX 2.1 · CycloneDX 1.6 · CFF 1.2.0 · OpenSSF Best Practices (passing)
+
+**Practices:** typed (mypy strict) · tested with 100 % statement and branch coverage · CodeQL · Bandit · Gitleaks · dependency-audited · hash-locked dependencies · independently reviewed. Details in [PRACTICES.md](PRACTICES.md); full statement with evidence in [COMPLIANCE.md](COMPLIANCE.md).
+<!-- standards:end -->
+
+<p align="center">
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/protoscience_logo.png" height="44" alt="PROTOSCIENCE">
+  </a>
+  <br><br>
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/brand/anulum_aaa_transparent.png" height="70" alt="ANULUM">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.anulum.li">
+    <img src="docs/assets/fortis_studio_logo.jpg" height="70" alt="Fortis Studio">
+  </a>
+  <br>
+  <em>Developed by <a href="https://www.anulum.li">ANULUM</a> / Fortis Studio under PROTOSCIENCE</em>
+</p>
 
 ## Text and data mining reservation
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
