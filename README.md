@@ -20,6 +20,7 @@ SC-NC-BRIDGES — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/sc-nc-bridges)](https://api.reuse.software/info/github.com/anulum/sc-nc-bridges)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17628/badge)](https://www.bestpractices.dev/projects/17628)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24987792.svg)](https://doi.org/10.5281/zenodo.24987792)
 
 SC-NC Bridges is being built as the bridge layer split out of SC-NeuroCore: the NIR exchange bundles that carry spiking networks to and from other frameworks, the adapters that measure what an exchange loses, and the import of domain models. It imports SC-NC Core, SC-NC Catalogue, SC-NC Engine, SC-NC Data, SC-NC Compiler and SC-NC Hardware. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed NIR bridge, framework adapter, model importer or qualified record schema.
 
@@ -79,7 +80,7 @@ Every future record will carry its source and environment digests, its numeric f
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or benchmark result.
 
 ## Licence
