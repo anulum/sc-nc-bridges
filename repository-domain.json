@@ -14,10 +14,10 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SC-NC-BRIDGES",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "67e61a954d474a1de4db923f13b446fffafd8dc46a28b5606b1011e9a5854d02",
-    "supported_range": ">=3.13.16,<3.14"
+    "development_lock_sha256": "b208dbe1690b454cad8b5ae87b60e73537485a5919c07d101347d1cfe05588cf",
+    "supported_range": ">=3.13.18,<3.14"
   },
   "validation_profile": {
     "id": "gotm.enterprise-repository-tier0.local-scaffold",
