@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-BRIDGES"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-bridges"
-LOCK_SHA256 = "3bfe79c1d1dc6c64d24549a2ad863ae178800a00d6e87a4902bcfcbed361399e"
+LOCK_SHA256 = "84b97c21258189e41b4a629e53ec8fac7a83edc9c31fbfa7dbfc5d93ed3a6035"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
