@@ -13,6 +13,7 @@ SC-NC-BRIDGES — repository foundation
 ## Current executable surface
 
 The checkout contains:
+
 - repository validation tooling;
 - dedicated tests;
 - workflow definitions;
