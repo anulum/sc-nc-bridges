@@ -24,7 +24,7 @@ LIFECYCLE = "public_repository"
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-bridges"
 PROFILE_SHA256 = "f453a70eae008c41f8d26a1f495ec3636f64739bcedb9caac0bdf8774300905c"
 STANDARD_SHA256 = "8421674a61444474447fad2f4d2bfc54dc5a1ea12ae988785e57dbcab385938c"
-LOCK_SHA256 = "ad50d4f591c95815bd0b4ac2e4c72f97d8675f79b73d67d4ec799f3ee4ad4c58"
+LOCK_SHA256 = "ff0d52b799b1e4fb9fddc3a5e77b340a0fd2a920ff4adfb6d6a041e2bbeee8d1"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
