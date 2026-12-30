@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/sc-nc-bridges/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "57d2d2a02410051625c32941b87e6c13e1159970a9708000baee82fed826e49b",
-    "tools/documentation_hooks.py": "82913421b76ad38df6800ab8ef06d6a1ffdc4e38a2cc01357547f95e566bb23b",
+    "tools/documentation_hooks.py": "25bac0631852e9afe0816f3fe989102374d7238081e1c6b5d302ab9f9388b4e9",
     "CITATION.cff": "bb1382d1d79f259fa2232022325fc8cb16ed963c8329b304077c9108c4431554",
     ".zenodo.json": "a62342cb099d21eeb3848eef85e93d6a5072156cd359d1407479fcc824e5d638",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
