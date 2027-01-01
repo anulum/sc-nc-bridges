@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # SC-NC-BRIDGES — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "SC-NC-BRIDGES"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/sc-nc-bridges"
-LOCK_SHA256 = "e64a63fb98819f65fbfe816f77aea9e363fc05710b1040c220e50bd4e0382473"
+LOCK_SHA256 = "e5027f394c2f9c0b252863e83ce179f6d10dc5751b900a1a5535ce43248175e4"
 MAX_INPUT_BYTES = 1_048_576
 #: The three record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
